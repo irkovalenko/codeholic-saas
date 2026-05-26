@@ -24,7 +24,7 @@ class DatabaseSeeder extends Seeder
         ]);
 
         Feature::create([
-            'image' => 'https://static-00.iconduck.com/assets.00/plus-icon-2048x2048-z6v59bd6.png',
+            'image' => 'https://as1.ftcdn.net/jpg/01/77/58/96/1000_F_177589663_bu47gHV0HmCJCyeHiRM1JKoDkbRIG9dh.jpg',
             'route_name' => 'feature1.index',
             'name' => 'Calculate Sum',
             'description' => 'Calculate sum of two numbers',

@@ -13,7 +13,8 @@ class UsedFeature extends Model
     protected $fillable = [
         'feature_id',
         'user_id',
-        'credits'
+        'credits',
+        'data'
     ];
 
     protected function casts(): array // tells to convert (cast) attribute data to array

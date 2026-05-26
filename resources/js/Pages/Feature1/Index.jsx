@@ -59,6 +59,12 @@ export default function Index({feature, answer}) {
               </div>
             </form>
 
+{answer !== null && answer !== undefined && (
+    <div className="mt-6 rounded-lg bg-green-100 p-4 text-green-800 dark:bg-green-900 dark:text-green-100">
+        Answer: {answer}
+    </div>
+)}
+
         </Feature>
     );
 
